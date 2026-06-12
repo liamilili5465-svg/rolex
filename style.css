@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+body {
+    background-color: #292929;
+}
+.header {
+    
+}
+
+.header__logo {
+    color: #F2F2F2;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.header__nav {
+    display: flex;
+    gap: 40px;
+}
+
+.header__link {
+    color: #F2F2F2;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.header__link:hover {
+    color: red;
+    transition: .3s;
+}
+
+.header__buttons {
+    background-color: white;
+}
+
+.header__button {
+    background-color: transparent;
+    border: none;
+}
