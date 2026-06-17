@@ -8,7 +8,19 @@ body {
     background-color: #292929;
 }
 .header {
-    
+   width: 100%; 
+}
+.header__container{
+    display: flex;
+  align-items: center;
+  margin: 0 auto;
+  height: 72px;
+  padding: 0 100px;
+  max-width: 1280px;
+  width: 100%;
+  justify-content: space-between;
+  gap: 62px;
+  position: relative;
 }
 
 .header__logo {
@@ -23,6 +35,7 @@ body {
 .header__nav {
     display: flex;
     gap: 40px;
+    flex: 1;
 }
 
 .header__link {
@@ -32,15 +45,25 @@ body {
 }
 
 .header__link:hover {
-    color: red;
+    color: #FFB568;
     transition: .3s;
 }
 
 .header__buttons {
-    background-color: white;
+    display: flex;
+    gap: 16px;
 }
 
 .header__button {
     background-color: transparent;
     border: none;
+}
+.header__square{
+    width: 480px;
+    height: 680px;
+    background-color: #EFBE8A;
+    position: absolute;
+    top: 0px;
+    right: 70px;
+    z-index: -5;
 }
